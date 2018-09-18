@@ -1,8 +1,6 @@
 # 秒杀系统demo
 参见博客:https://blog.csdn.net/chengzhang1989/article/details/81711734
 
-how to run this project?
-
 1，	执行文件sql.sql
 
 2，	安装好redis,这里我使用的版本是3.2.11,安装步骤百度之
